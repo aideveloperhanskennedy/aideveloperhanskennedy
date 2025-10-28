@@ -49,9 +49,7 @@ CRM analytics dashboard built with .NET, SQL Server, and responsive UI for globa
 
 ## 🤝 Let’s Connect  
 
-- 💼 **LinkedIn:** [linkedin.com/in/yourname](https://linkedin.com/in/yourname)   
-- 📧 **Email:** developer.dhk@gmail.com  
-- 🌐 **GitHub:** [github.aideveloperhanskennyourusernameloperhanskennedttpsideveloperhanskennettpsideveloperhanskennttpsideveloperhanskenttpsideveloperhanskettpsideveloperhanskttpsideveloperhansttpsideveloperhanttpsideveloperhattpsideveloperhttpsideveloperttpsidevelopettpsidevelopttpsidevelottpsidevelttpsidevettpsidevttpsidettpsidttpsttpstpsidttpsittpsttpsttpsttps://github.com/yourusername)
+- 💼 **LinkedIn:** [linkedin.com/in/aaaaaaaaaaaideveloperhanskennedyidevelopehanskennedyidevelophanskennedyidevelohanskennedyidevelhanskennedyidevehanskennedyidevhanskennedyidehanskennedyidhanskennedyihanskennedyhsideveloperhanskrhanskevettpsidevttpsidettpsidttpsttpstpsidttpsittpsttpsttpsttps://github.com/yourusername)
 
 ---
 
